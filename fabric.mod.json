@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuilder",
+  "version": "${version}",
+  "name": "Schematic AutoBuilder",
+  "description": "Loads .litematic / .schem files and builds them with normal block placement, restocking from a chest you select with an axe.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.autobuilder.AutoBuilderClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
